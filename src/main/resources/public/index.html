@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telechange</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #F5F9FF;
+        }
+
+        .container {
+            max-width: 50rem;
+            margin: 0 auto;
+            padding: 1.25rem;
+        }
+
+        h1 {
+            font-size: 3rem;
+            color: #070452;
+        }
+
+        #instructions {
+            font-size: 1rem;
+            color: #1C16C5;
+            margin-bottom: 0.5rem;
+            font-family: sans-serif;
+        }
+
+        #text-content {
+            margin-bottom: 1rem;
+            font-size: 1rem;
+            white-space: pre-wrap;
+            user-select: text;
+            border: 0.0625rem solid #ccc;
+            padding: 0.75rem;
+            border-radius: 0.25rem;
+            background-color: #F5FEF6;
+        }
+
+        button {
+            padding: 0.5rem 1.125rem;
+            background-color: #1C16C5;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-family: sans-serif;
+        }
+
+         button:hover {
+            background-color: #070452;
+        }
+
+        #error-message {
+            color: #FFADAD;
+            margin-top: 0.75rem;
+            font-size: 0.9rem;
+        }
+
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Welcome to TeleChange!</h1>
+    <p id="instructions">Lets transform some text, mark some of the text within the box and click the transform button.</p>
+    <div id="text-content"></div>
+
+    <button id="transformButton">Transform</button>
+    <p id="error-message"></p>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="app.js"></script>
+</div>
+</body>
+</html>
